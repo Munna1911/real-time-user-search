@@ -1,0 +1,180 @@
+body{
+    background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20230611/pngtree-single-tree-sits-on-the-grassy-hill-image_2967647.jpg);
+    background-size: cover;
+
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-around;
+}
+
+.brand{
+    width: 20%;
+    display: flex;
+    margin-left: 3rem;
+}
+
+.nav{
+    display: flex;
+    flex: 1;
+    margin-top: 1rem;
+    /* margin-left: 1rem; */
+    gap: 3rem;
+}
+
+.nav a{
+    text-decoration: none;
+    color: white;
+}
+
+.nav a:hover{
+    color: orange;
+}
+
+.navbar.int{
+    margin-right: 5rem;
+}
+
+.int input{
+    margin-right: 0;
+    margin-top: 0.5rem;border: none;
+    border-radius: 3px;
+}
+.int button{
+    margin-right: 0;
+    height: 20px;
+    background-color: rgb(248, 163, 7);
+    color: white;
+    border: none;
+    border-radius: 3px;
+
+}
+
+h2{
+    color:orange;
+    font-weight: 900;
+    margin-top: 1rem;
+}
+
+.brand i{
+    margin-top: 1.4rem;
+    margin-left: 0.2rem;
+    color: grey;
+    font-size: 0.7rem;
+}
+
+.main_content{
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+}
+
+.sub_content1{
+    width: 50%;
+    margin-top: 4rem;
+    margin-left: 3rem;
+    line-height: 1rem;
+    color: white;
+}
+
+.first{
+    color: white;
+    font-weight: bolder;
+}
+
+.sec{
+    color: orange;
+    font-weight: bolder;
+}
+
+.sub_content1 button{
+    background-color: orange;
+    font-weight:200;
+    border: none;
+    border-radius: 5px;
+    width: 7rem;
+}
+
+.sub_content1 button:hover{
+    background-color: white;
+    color: black;
+}
+
+.sub_content2{
+    width: 50%;
+    margin-top: 4rem;
+}
+
+.main1{
+    height: 100%;
+    width: 40%;
+    border: 2px solid black;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #121212;
+    align-items: center;
+    margin-left: 40%;
+}
+
+.btn1{
+    background-color: white;
+    color: orange;
+    margin-top: 1rem;
+    border: none;
+    border-radius: 5px;
+    width: 85%;
+}
+
+.input{
+    border: none;
+    background-color: #121212;
+    border-bottom: 1px solid orange ;
+    margin-top: 1rem;
+    width: 85%;
+}
+
+.btn2{
+    background-color: orange;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    margin-top: 1rem;
+    width: 85%;
+    cursor: pointer;
+}
+
+.main1 p{
+    color: white;
+    text-align: center;
+    line-height: 1rem;
+}
+
+.main1 p a{
+    color: orange;
+}
+
+.icon{
+    color: white;
+    text-align: center;
+    opacity: 0.7;
+    padding: 1rem;
+}
+
+.icon i:hover{
+    opacity: 1;
+    color: orange;
+    font-size: 1.3rem;
+}
+
+@media(max-width:960px){
+    .int{
+        display: none;
+    }
+}
+
